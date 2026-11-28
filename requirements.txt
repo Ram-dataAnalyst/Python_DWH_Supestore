@@ -1,0 +1,7 @@
+pandas~=3.0.6
+openpyxl
+python-dotenv~=1.2.4
+google-genai
+SQLAlchemy~=2.1.5
+psycopg[binary]
+numpy~=2.5.4

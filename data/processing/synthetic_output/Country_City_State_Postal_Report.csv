@@ -1,0 +1,101 @@
+Country,City,State,Postal_Code,Market,Region,Order_Row_Count
+Australia,Adelaide,South Australia,5000,APAC,Oceania,984
+Australia,Brisbane,Queensland,4000,APAC,Oceania,1039
+Australia,Canberra,Australian Capital Territory,2600,APAC,Oceania,976
+Australia,Gold Coast,Queensland,4217,APAC,Oceania,951
+Australia,Hobart,Tasmania,7000,APAC,Oceania,1019
+Australia,Melbourne,Victoria,3000,APAC,Oceania,1015
+Australia,Newcastle,New South Wales,2300,APAC,Oceania,1006
+Australia,Perth,Western Australia,6000,APAC,Oceania,1017
+Australia,Sydney,New South Wales,2000,APAC,Oceania,993
+Australia,Wollongong,New South Wales,2500,APAC,Oceania,964
+Brazil,Belo Horizonte,Minas Gerais,30000-000,LATAM,South America,977
+Brazil,Brasilia,Federal District,70000-000,LATAM,South America,1033
+Brazil,Curitiba,Parana,80000-000,LATAM,South America,1027
+Brazil,Fortaleza,Ceara,60000-000,LATAM,South America,1003
+Brazil,Manaus,Amazonas,69000-000,LATAM,South America,1001
+Brazil,Porto Alegre,Rio Grande do Sul,90000-000,LATAM,South America,986
+Brazil,Recife,Pernambuco,50000-000,LATAM,South America,1000
+Brazil,Rio de Janeiro,Rio de Janeiro,20000-000,LATAM,South America,1019
+Brazil,Salvador,Bahia,40000-000,LATAM,South America,923
+Brazil,Sao Paulo,Sao Paulo,01000-000,LATAM,South America,993
+Canada,Calgary,Alberta,T2P 1J9,Canada,Western Canada,974
+Canada,Edmonton,Alberta,T5J 0N3,Canada,Western Canada,968
+Canada,Hamilton,Ontario,L8P 1A1,Canada,Eastern Canada,993
+Canada,Kitchener,Ontario,N2G 1A1,Canada,Eastern Canada,970
+Canada,Montreal,Quebec,H2Y 1C6,Canada,Eastern Canada,983
+Canada,Ottawa,Ontario,K1P 1J1,Canada,Eastern Canada,994
+Canada,Quebec City,Quebec,G1R 4P5,Canada,Eastern Canada,972
+Canada,Toronto,Ontario,M5H 2N2,Canada,Eastern Canada,1016
+Canada,Vancouver,British Columbia,V6B 1A1,Canada,Western Canada,1013
+Canada,Winnipeg,Manitoba,R3B 1B9,Canada,Eastern Canada,976
+China,Beijing,Beijing,100000,APAC,Eastern Asia,989
+China,Chengdu,Sichuan,610000,APAC,Eastern Asia,1011
+China,Guangzhou,Guangdong,510000,APAC,Eastern Asia,1041
+China,Hangzhou,Zhejiang,310000,APAC,Eastern Asia,1007
+China,Nanjing,Jiangsu,210000,APAC,Eastern Asia,978
+China,Shanghai,Shanghai,200000,APAC,Eastern Asia,977
+China,Shenzhen,Guangdong,518000,APAC,Eastern Asia,1013
+China,Tianjin,Tianjin,300000,APAC,Eastern Asia,1010
+China,Wuhan,Hubei,430000,APAC,Eastern Asia,1018
+China,Xian,Shaanxi,710000,APAC,Eastern Asia,942
+France,Bordeaux,Nouvelle-Aquitaine,33000,EU,Western Europe,1016
+France,Lille,Hauts-de-France,59000,EU,Western Europe,951
+France,Lyon,Auvergne-Rhone-Alpes,69001,EU,Western Europe,1056
+France,Marseille,Provence-Alpes-Cote d'Azur,13001,EU,Western Europe,916
+France,Montpellier,Occitanie,34000,EU,Western Europe,978
+France,Nantes,Pays de la Loire,44000,EU,Western Europe,1036
+France,Nice,Provence-Alpes-Cote d'Azur,06000,EU,Western Europe,1037
+France,Paris,Ile-de-France,75001,EU,Western Europe,1028
+France,Strasbourg,Grand Est,67000,EU,Western Europe,979
+France,Toulouse,Occitanie,31000,EU,Western Europe,996
+Germany,Berlin,Berlin,10115,EU,Western Europe,1074
+Germany,Cologne,North Rhine-Westphalia,50667,EU,Western Europe,997
+Germany,Dortmund,North Rhine-Westphalia,44135,EU,Western Europe,1016
+Germany,Dusseldorf,North Rhine-Westphalia,40213,EU,Western Europe,1016
+Germany,Essen,North Rhine-Westphalia,45127,EU,Western Europe,995
+Germany,Frankfurt,Hesse,60311,EU,Western Europe,965
+Germany,Hamburg,Hamburg,20095,EU,Western Europe,978
+Germany,Leipzig,Saxony,04109,EU,Western Europe,972
+Germany,Munich,Bavaria,80331,EU,Western Europe,1013
+Germany,Stuttgart,Baden-Wurttemberg,70173,EU,Western Europe,970
+India,Ahmedabad,Gujarat,380001,APAC,Southern Asia,1039
+India,Bengaluru,Karnataka,560001,APAC,Southern Asia,1040
+India,Chennai,Tamil Nadu,600001,APAC,Southern Asia,928
+India,Delhi,Delhi,110001,APAC,Southern Asia,1043
+India,Hyderabad,Telangana,500001,APAC,Southern Asia,959
+India,Jaipur,Rajasthan,302001,APAC,Southern Asia,996
+India,Kolkata,West Bengal,700001,APAC,Southern Asia,992
+India,Lucknow,Uttar Pradesh,226001,APAC,Southern Asia,982
+India,Mumbai,Maharashtra,400001,APAC,Southern Asia,981
+India,Pune,Maharashtra,411001,APAC,Southern Asia,1047
+Japan,Fukuoka,Fukuoka,810-0001,APAC,Eastern Asia,962
+Japan,Kawasaki,Kanagawa,210-0007,APAC,Eastern Asia,995
+Japan,Kobe,Hyogo,650-0001,APAC,Eastern Asia,968
+Japan,Kyoto,Kyoto,600-8001,APAC,Eastern Asia,978
+Japan,Nagoya,Aichi,450-0002,APAC,Eastern Asia,962
+Japan,Osaka,Osaka,530-0001,APAC,Eastern Asia,983
+Japan,Saitama,Saitama,330-0063,APAC,Eastern Asia,1016
+Japan,Sapporo,Hokkaido,060-0001,APAC,Eastern Asia,1028
+Japan,Tokyo,Tokyo,100-0001,APAC,Eastern Asia,998
+Japan,Yokohama,Kanagawa,231-0005,APAC,Eastern Asia,995
+United Kingdom,Birmingham,England,B1 1AA,EU,Western Europe,996
+United Kingdom,Bristol,England,BS1 4ST,EU,Western Europe,1034
+United Kingdom,Edinburgh,Scotland,EH1 1YZ,EU,Western Europe,1015
+United Kingdom,Glasgow,Scotland,G1 1AA,EU,Western Europe,988
+United Kingdom,Leeds,England,LS1 1UR,EU,Western Europe,972
+United Kingdom,Leicester,England,LE1 5XY,EU,Western Europe,999
+United Kingdom,Liverpool,England,L1 1JQ,EU,Western Europe,1034
+United Kingdom,London,England,SW1A 1AA,EU,Western Europe,995
+United Kingdom,Manchester,England,M1 1AE,EU,Western Europe,1022
+United Kingdom,Sheffield,England,S1 2HE,EU,Western Europe,953
+United States,Chicago,Illinois,60601,US,Central US,1024
+United States,Dallas,Texas,75201,US,Southern US,966
+United States,Houston,Texas,77002,US,Southern US,1000
+United States,Los Angeles,California,90012,US,Western US,1021
+United States,New York,New York,10001,US,Eastern US,1025
+United States,Philadelphia,Pennsylvania,19103,US,Eastern US,950
+United States,Phoenix,Arizona,85004,US,Western US,988
+United States,San Antonio,Texas,78205,US,Southern US,985
+United States,San Diego,California,92101,US,Western US,1018
+United States,San Jose,California,95113,US,Western US,1034

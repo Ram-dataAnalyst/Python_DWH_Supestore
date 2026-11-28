@@ -1,0 +1,9 @@
+Metric,Value
+Source files processed,6
+Consolidated rows,99671
+Duplicate rows removed,0
+Unique customers,840
+Unique orders,51275
+Geography combinations in output,100
+Rows in customer conflict report,51
+Rows in geography conflict report,851
